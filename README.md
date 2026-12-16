@@ -269,6 +269,7 @@ Errores de esta ruta:
 - [teamo-lab/claude-api-card-declined](https://github.com/teamo-lab/claude-api-card-declined): si Anthropic rechaza tu tarjeta (en inglés)
 - [teamo-lab/openrouter-usdt](https://github.com/teamo-lab/openrouter-usdt): OpenRouter solo acepta USDC; qué hacer si tenés USDT (en inglés)
 - [teamo-lab/new-llm-api-releases](https://github.com/teamo-lab/new-llm-api-releases): modelos nuevos el día del lanzamiento: ID, precio oficial y ejemplos de código (en inglés)
+- [teamo-lab/claude-code-codex-russia](https://github.com/teamo-lab/claude-code-codex-russia): guía en ruso para Claude Code, Codex CLI (Responses API) y Gemini 4
 
 <!--
 Fuentes de "¿Por qué USDT en Argentina?" (consultadas el 2026-10-19):
